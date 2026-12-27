@@ -2,7 +2,7 @@
 
 A role-based full-stack application for managing students, courses, groups, assignments, submission confirmations, grading, and assignment progress.
 
-Built as a Full Stack technical task for Joineazy.
+Built a Full Stack technical task for Joineazy.
 
 ## Live Demo
 
