@@ -5,8 +5,7 @@ A role-based full-stack application for managing students, courses, groups, assi
 
 ## Live Demo
 
-- **Frontend:** https://joineazy-assignment-system.vercel.app
-- 
+- **Frontend:** https://joineazy-assignment-system.vercel.app 
 - **API Documentation:** https://joineazy-backend-4ja5.onrender.com/api-docs
 
 ## Overview
